@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-bunker: #121316;
+    --bg-bunker-elevated: #1A1C21;
+    --bg-paper: #F2EFE9;
+    --bg-paper-elevated: #EAE5DC;
+    --accent-soviet: #D9381E;
+    --accent-nato: #2B5B84;
+    --concrete: #6E737B;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.font-serif-editorial {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-sans-archival {
+  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-mono-archival {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle archival film grain overlay */
+.bg-film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.045'/%3E%3C/svg%3E");
+}
+
+/* Subtle blueprint grid lines */
+.bg-blueprint-dark {
+  background-image:
+    linear-gradient(to right, rgba(242, 239, 233, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 239, 233, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-blueprint-light {
+  background-image:
+    linear-gradient(to right, rgba(18, 19, 22, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 19, 22, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Archival rubber stamp treatment */
+.archival-stamp {
+  border: 2px solid currentColor;
+  letter-spacing: 0.14em;
+  transform: rotate(-2.5deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

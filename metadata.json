@@ -1,0 +1,6 @@
+{
+  "name": "Żelazna Kurtyna: Podzielony Kontynent (1945–1989)",
+  "description": "Interaktywne archiwum historyczne o Żelaznej Kurtynie, podziale Europy, życiu codziennym w bloku wschodnim oraz drodze do wolności w latach 1945–1991.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
